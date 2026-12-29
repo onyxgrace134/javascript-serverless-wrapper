@@ -161,3 +161,4 @@ namespace CoreCms.Net.Model.Entities
         public DateTime? updateTime { get; set; }
     }
 }
+// 5896c0
